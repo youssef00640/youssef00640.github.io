@@ -111,6 +111,7 @@ ul.pts li::before{content:"▸";position:absolute;left:0;color:var(--accent);fon
 .t4{background:linear-gradient(135deg,#3a2a12,#16151f)}
 .t5{background:linear-gradient(135deg,#1b2a4a,#11131e)}
 .t6{background:linear-gradient(135deg,#3a1630,#15131e)}
+.t7{background:linear-gradient(135deg,#0d3b3f,#111a24)}
 .badge{position:absolute;top:14px;left:14px;font-family:var(--mono);font-size:11px;background:rgba(7,8,13,.6);border:1px solid rgba(255,255,255,.12);padding:3px 10px;border-radius:99px}
 .pb{padding:22px;flex:1;display:flex;flex-direction:column}
 .pb h3{font-size:17px;font-weight:600;margin-bottom:8px;line-height:1.35}
@@ -289,8 +290,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="eyebrow">03 — Projects</div>
     <h2>Things I've built</h2>
     <div class="filters" id="filters">
-      <button class="f on" data-f="all">All<sup>7</sup></button>
-      <button class="f" data-f="sec">Security<sup>3</sup></button>
+      <button class="f on" data-f="all">All<sup>8</sup></button>
+      <button class="f" data-f="sec">Security<sup>4</sup></button>
       <button class="f" data-f="web">Web<sup>3</sup></button>
       <button class="f" data-f="db">Data &amp; desktop<sup>2</sup></button>
     </div>
@@ -321,6 +322,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           </ul>
           <div class="tags"><span class="tag">Python</span><span class="tag">PDF</span><span class="tag">Vuln mgmt</span></div>
           <a class="plink" href="https://github.com/youssef00640/exposure-report" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+      </article>
+      <article class="proj" data-c="sec">
+        <div class="thumb t7"><span class="badge">SECURITY · 2026</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="pb">
+          <h3>Network IDS Lab — Snort</h3>
+          <p>Host-only lab where a Snort sensor watches an Apache server and I detect live attacks launched from a Windows box.</p>
+          <ul class="pts">
+            <li>Custom rules: ICMP recon, SYN scan, ping flood &amp; SQL injection</li>
+            <li>Rate-based thresholds (detection_filter) to separate scans from noise</li>
+            <li>Debugged a NIC checksum-offload issue that blocked session tracking</li>
+          </ul>
+          <div class="tags"><span class="tag">Snort</span><span class="tag">IDS/IPS</span><span class="tag">Apache</span><span class="tag">VirtualBox</span></div>
+          <a class="plink" href="https://github.com/youssef00640/snort-ids-lab" target="_blank" rel="noopener">View on GitHub ↗</a>
         </div>
       </article>
       <article class="proj" data-c="web">
